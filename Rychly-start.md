@@ -1,5 +1,3 @@
-# Rychlý start a ověření
-
 [← Domů](Home)
 
 Kanonický postup je v [`README.md` § Run](https://github.com/tylmarek1/C01/blob/main/README.md#run) a v

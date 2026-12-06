@@ -1,5 +1,3 @@
-# Cvičení C01–C12
-
 [← Domů](Home)
 
 Ke každému cvičení: odkaz na doslovné zadání, co jsme odevzdali a kde je důkaz. Aktuální stav

@@ -1,5 +1,3 @@
-# Architektura na jedné stránce
-
 [← Domů](Home)
 
 Úplná architektura a všechna rozhodnutí jsou v

@@ -1,5 +1,3 @@
-# Glosář ID a pojmů
-
 [← Domů](Home)
 
 Dokumentace používá hodně identifikátorů. Tady je každá řada: co znamená a kde je definovaná.

@@ -1,5 +1,3 @@
-# Pro hodnotitele: kritéria → důkazy
-
 [← Domů](Home)
 
 Závěrečné odevzdání hodnotí CP1 (20 b.) a CP2 (25 b.) najednou podle tabulek v

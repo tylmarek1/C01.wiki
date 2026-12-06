@@ -1,5 +1,3 @@
-# Confirm Reservation od cíle po test
-
 [← Domů](Home)
 
 **Confirm Reservation (OP-03)** je funkce, kterou deklarujeme jako dokončenou
