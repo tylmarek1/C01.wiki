@@ -22,6 +22,7 @@ z této složky skriptem [`to-github-wiki.py`](https://github.com/tylmarek1/C01/
 | **30 minut**, chcete pochopit návrh | [Architektura na jedné stránce](Architektura), pak [Confirm Reservation od cíle po test](Confirm-od-cile-po-test) |
 | konkrétní cvičení C01–C12 | [Cvičení C01–C12](Cviceni-C01-C12) |
 | ID, kterému nerozumíte (BR-02, VE-03.6, DD-T7, R-09 …) | [Glosář ID a pojmů](Glosar) |
+| konkrétní endpoint, funkci, metodu nebo komponentu | [API](API-endpointy), [Backend](Backend-reference), [Frontend](Frontend-reference) |
 
 ## Stránky
 
@@ -34,6 +35,17 @@ z této složky skriptem [`to-github-wiki.py`](https://github.com/tylmarek1/C01/
    funkce prošlá vrstvu po vrstvě s klikacími odkazy.
 5. [Cvičení C01–C12](Cviceni-C01-C12): co zadání chtělo, co jsme odevzdali, kde je důkaz a co chybí.
 6. [Glosář ID a pojmů](Glosar): všechny řady identifikátorů a kde je která definovaná.
+
+**Referenční příručka kódu.** Tyto stránky jsou generované z docstringů a JSDoc v kódu
+skriptem [`gen-code-reference.py`](https://github.com/tylmarek1/C01/blob/main/docs/wiki/gen-code-reference.py). Dokumentace tedy žije u kódu a
+stránky ji jen sbírají. CI selže, pokud v kódu přibude nezdokumentovaná funkce, metoda, třída
+nebo komponenta.
+
+7. [API: všechny endpointy](API-endpointy): metoda, cesta, obsluhující funkce a popis. Totéž
+   ukazuje běžící backend na `/docs` (Swagger UI).
+8. [Backend: moduly, třídy a funkce](Backend-reference): každý modul `backend/src/reservations/` s
+   docstringy a odkazem na řádek.
+9. [Frontend: stránky, komponenty, hooky a funkce](Frontend-reference): každý soubor `frontend/src/`.
 
 ## Hlavní dokumenty (zdroje pravdy)
 

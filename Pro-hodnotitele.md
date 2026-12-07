@@ -127,9 +127,9 @@ Pilot s AI agentem **není** validace a tak ho také nevydáváme.
 | Co ukazujeme | Kde |
 |---|---|
 | Přesný postup spuštění a testů | [Rychlý start](Rychly-start), [`README.md` § Run](https://github.com/tylmarek1/C01/blob/main/README.md#run) |
-| CI: backend na PostgreSQL 16, frontend build + lint | [`.github/workflows/ci.yml`](https://github.com/tylmarek1/C01/blob/main/.github/workflows/ci.yml) |
+| CI: backend na PostgreSQL 16, frontend build + lint, kontrola dokumentace kódu (job `docs`) | [`.github/workflows/ci.yml`](https://github.com/tylmarek1/C01/blob/main/.github/workflows/ci.yml) |
 | Čistý klon na druhém stroji (Windows), dvě nalezené a opravené chyby přenositelnosti | [Follow-up 2026-11-29 — clean checkout](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-11-29--clean-checkout-on-a-second-machine-c09-step-5) |
-| Identita release včetně sha256 buildů | [Release `v4.2.3`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v423-2026-12-05), [`release-build.sh`](https://github.com/tylmarek1/C01/blob/main/docs/release-build.sh) |
+| Identita release včetně sha256 buildů | [Release `v4.2.4`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v424-2026-12-07), [`release-build.sh`](https://github.com/tylmarek1/C01/blob/main/docs/release-build.sh) |
 | Tagy historických baseline (pro ZIP bez `.git`) | [`git-history.txt`](https://github.com/tylmarek1/C01/blob/main/docs/git-history.txt), [`CHANGELOG.md`](https://github.com/tylmarek1/C01/blob/main/CHANGELOG.md) |
 
 **Mezera:** čistý checkout zatím provedl jen autor změny, ne jiný člen týmu (R-01, I-3).
