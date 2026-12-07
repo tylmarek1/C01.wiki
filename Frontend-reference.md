@@ -8,7 +8,7 @@ Zdokumentováno **429 z 429** (100 %).
 ## Vstup a routování
 
 
-### App.tsx
+### `App.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/App.tsx)
 
@@ -23,7 +23,7 @@ Route table of the single-page app.
 
 
 
-### main.tsx
+### `main.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/main.tsx)
 
@@ -35,7 +35,7 @@ Browser entry point: mounts &lt;App&gt; into `#root` inside the global providers
 ## Knihovna (lib/): API klient, dotazy, formátování, i18n
 
 
-### lib/amenities.ts
+### `lib/amenities.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/amenities.ts)
 
@@ -62,7 +62,7 @@ Court amenities: the canonical order, an icon per amenity and their localized na
 
 
 
-### lib/api.ts
+### `lib/api.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/api.ts)
 
@@ -135,7 +135,7 @@ Every backend call in the app goes through `api` (wrapped in TanStack Query hook
 
 
 
-### lib/auth-context.tsx
+### `lib/auth-context.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/auth-context.tsx)
 
@@ -158,7 +158,7 @@ Authentication state for the whole app: the JWT (ADR-003), the signed-in user, a
 
 
 
-### lib/booking.ts
+### `lib/booking.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/booking.ts)
 
@@ -173,7 +173,7 @@ Links into the booking page (`/app/book`).
 
 
 
-### lib/chat-socket.ts
+### `lib/chat-socket.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/chat-socket.ts)
 
@@ -218,7 +218,7 @@ The single per-tab chat WebSocket (`/ws/chat`, ADR-004) and a tiny pub/sub over 
 
 
 
-### lib/format.ts
+### `lib/format.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/format.ts)
 
@@ -289,7 +289,7 @@ Date, time, number and currency formatting that follows the UI language. Compone
 
 
 
-### lib/i18n.tsx
+### `lib/i18n.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/i18n.tsx)
 
@@ -328,7 +328,7 @@ UI translations (EN/CS): language state, `t()` lookup with `{var}` interpolation
 
 
 
-### lib/image.ts
+### `lib/image.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/image.ts)
 
@@ -345,7 +345,7 @@ Client-side image preprocessing for uploads (avatars, court/review/chat pictures
 
 
 
-### lib/notification-categories.ts
+### `lib/notification-categories.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/notification-categories.ts)
 
@@ -366,7 +366,7 @@ User-facing groups of notification types for the mute settings.
 
 
 
-### lib/payment-status.ts
+### `lib/payment-status.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/payment-status.ts)
 
@@ -411,7 +411,7 @@ Presentation and eligibility helpers for payments (ADR-010).
 
 
 
-### lib/push.ts
+### `lib/push.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/push.ts)
 
@@ -452,7 +452,7 @@ Browser side of Web Push (ADR-005): registering `/sw.js`, subscribing with the s
 
 
 
-### lib/queries.ts
+### `lib/queries.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/queries.ts)
 
@@ -521,7 +521,7 @@ Shared query hooks for resources read from more than one place (shell badges + a
 
 
 
-### lib/query-client.ts
+### `lib/query-client.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/query-client.ts)
 
@@ -536,7 +536,7 @@ The app-wide TanStack Query client (provided in `main.tsx`).
 
 
 
-### lib/reservation-status.ts
+### `lib/reservation-status.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/reservation-status.ts)
 
@@ -605,7 +605,7 @@ Presentation helpers for reservation statuses (BR-09 lifecycle): badge tones, ac
 
 
 
-### lib/slots.ts
+### `lib/slots.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/slots.ts)
 
@@ -664,7 +664,7 @@ Booking-grid logic: which start times a court offers on a day and what state eac
 
 
 
-### lib/theme.tsx
+### `lib/theme.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/theme.tsx)
 
@@ -697,7 +697,7 @@ Light/dark theme state, persisted in `localStorage` (`courtly.theme`) and applie
 
 
 
-### lib/time-of-day.ts
+### `lib/time-of-day.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/time-of-day.ts)
 
@@ -715,7 +715,7 @@ Light/dark theme state, persisted in `localStorage` (`courtly.theme`) and applie
 
 
 
-### lib/use-now.ts
+### `lib/use-now.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/use-now.ts)
 
@@ -730,7 +730,7 @@ A ticking clock hook for render-time "now".
 
 
 
-### lib/user-role.ts
+### `lib/user-role.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/user-role.ts)
 
@@ -751,7 +751,7 @@ Presentation helpers for user roles: badge colours and localized names.
 
 
 
-### lib/utils.ts
+### `lib/utils.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/utils.ts)
 
@@ -778,7 +778,7 @@ Small generic helpers shared across components.
 
 
 
-### lib/venue.ts
+### `lib/venue.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/lib/venue.ts)
 
@@ -820,7 +820,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 ## Typy (types/)
 
 
-### types/index.ts
+### `types/index.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/types/index.ts)
 
@@ -1279,7 +1279,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 ## Stránky (pages/)
 
 
-### pages/AboutPage.tsx
+### `pages/AboutPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/AboutPage.tsx)
 
@@ -1291,7 +1291,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/ContactPage.tsx
+### `pages/ContactPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/ContactPage.tsx)
 
@@ -1303,7 +1303,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/HelpPage.tsx
+### `pages/HelpPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/HelpPage.tsx)
 
@@ -1333,7 +1333,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/NotFoundPage.tsx
+### `pages/NotFoundPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/NotFoundPage.tsx)
 
@@ -1345,7 +1345,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/AdminPage.tsx
+### `pages/app/AdminPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/AdminPage.tsx)
 
@@ -1357,7 +1357,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/BookCourtPage.tsx
+### `pages/app/BookCourtPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/BookCourtPage.tsx)
 
@@ -1383,7 +1383,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/ChatPage.tsx
+### `pages/app/ChatPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/ChatPage.tsx)
 
@@ -1429,7 +1429,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/DashboardPage.tsx
+### `pages/app/DashboardPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/DashboardPage.tsx)
 
@@ -1461,7 +1461,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/OpenGamesPage.tsx
+### `pages/app/OpenGamesPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/OpenGamesPage.tsx)
 
@@ -1475,7 +1475,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/PlayerProfilePage.tsx
+### `pages/app/PlayerProfilePage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/PlayerProfilePage.tsx)
 
@@ -1493,7 +1493,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/PlayersDirectoryPage.tsx
+### `pages/app/PlayersDirectoryPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/PlayersDirectoryPage.tsx)
 
@@ -1535,7 +1535,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/ProfilePage.tsx
+### `pages/app/ProfilePage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/ProfilePage.tsx)
 
@@ -1577,7 +1577,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/SettingsPage.tsx
+### `pages/app/SettingsPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/SettingsPage.tsx)
 
@@ -1643,7 +1643,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/TeamDetailPage.tsx
+### `pages/app/TeamDetailPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/TeamDetailPage.tsx)
 
@@ -1675,7 +1675,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/TeamsPage.tsx
+### `pages/app/TeamsPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/TeamsPage.tsx)
 
@@ -1705,7 +1705,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/AuditTab.tsx
+### `pages/app/admin/AuditTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/AuditTab.tsx)
 
@@ -1729,7 +1729,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/AvailabilityTab.tsx
+### `pages/app/admin/AvailabilityTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/AvailabilityTab.tsx)
 
@@ -1741,7 +1741,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/ChallengesTab.tsx
+### `pages/app/admin/ChallengesTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/ChallengesTab.tsx)
 
@@ -1753,7 +1753,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/CourtsTab.tsx
+### `pages/app/admin/CourtsTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/CourtsTab.tsx)
 
@@ -1783,7 +1783,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/OverviewTab.tsx
+### `pages/app/admin/OverviewTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/OverviewTab.tsx)
 
@@ -1801,7 +1801,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/PaymentsTab.tsx
+### `pages/app/admin/PaymentsTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/PaymentsTab.tsx)
 
@@ -1813,7 +1813,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/PriceRulesDialog.tsx
+### `pages/app/admin/PriceRulesDialog.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/PriceRulesDialog.tsx)
 
@@ -1831,7 +1831,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/ReservationsTab.tsx
+### `pages/app/admin/ReservationsTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/ReservationsTab.tsx)
 
@@ -1855,7 +1855,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/UsersTab.tsx
+### `pages/app/admin/UsersTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/UsersTab.tsx)
 
@@ -1867,7 +1867,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/VenuesTab.tsx
+### `pages/app/admin/VenuesTab.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/VenuesTab.tsx)
 
@@ -1915,7 +1915,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/app/admin/use-reservation-actions.ts
+### `pages/app/admin/use-reservation-actions.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/app/admin/use-reservation-actions.ts)
 
@@ -1927,7 +1927,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/auth/LoginPage.tsx
+### `pages/auth/LoginPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/auth/LoginPage.tsx)
 
@@ -1939,7 +1939,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/auth/RegisterPage.tsx
+### `pages/auth/RegisterPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/auth/RegisterPage.tsx)
 
@@ -1957,7 +1957,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/courts/CourtDetailPage.tsx
+### `pages/courts/CourtDetailPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/courts/CourtDetailPage.tsx)
 
@@ -1983,7 +1983,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/courts/CourtsPage.tsx
+### `pages/courts/CourtsPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/courts/CourtsPage.tsx)
 
@@ -2003,7 +2003,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### pages/landing/LandingPage.tsx
+### `pages/landing/LandingPage.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/pages/landing/LandingPage.tsx)
 
@@ -2032,7 +2032,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 ## Sdílené komponenty (components/shared/)
 
 
-### components/shared/achievement-icon.tsx
+### `components/shared/achievement-icon.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/achievement-icon.tsx)
 
@@ -2044,7 +2044,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### components/shared/activity-feed-item.tsx
+### `components/shared/activity-feed-item.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/activity-feed-item.tsx)
 
@@ -2056,7 +2056,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### components/shared/app-layout.tsx
+### `components/shared/app-layout.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/app-layout.tsx)
 
@@ -2098,7 +2098,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### components/shared/app-nav.tsx
+### `components/shared/app-nav.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/app-nav.tsx)
 
@@ -2152,7 +2152,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### components/shared/auth-layout.tsx
+### `components/shared/auth-layout.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/auth-layout.tsx)
 
@@ -2164,7 +2164,7 @@ Venue-local clock and open/closed status, evaluated in Europe/Prague time.
 
 
 
-### components/shared/charts.tsx
+### `components/shared/charts.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/charts.tsx)
 
@@ -2203,7 +2203,7 @@ Small, dependency-free chart marks for the admin dashboard. Single-series only (
 
 
 
-### components/shared/command-menu.tsx
+### `components/shared/command-menu.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/command-menu.tsx)
 
@@ -2221,7 +2221,7 @@ Small, dependency-free chart marks for the admin dashboard. Single-series only (
 
 
 
-### components/shared/confirm-dialog.tsx
+### `components/shared/confirm-dialog.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/confirm-dialog.tsx)
 
@@ -2233,7 +2233,7 @@ Small, dependency-free chart marks for the admin dashboard. Single-series only (
 
 
 
-### components/shared/countdown.tsx
+### `components/shared/countdown.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/countdown.tsx)
 
@@ -2245,7 +2245,7 @@ Small, dependency-free chart marks for the admin dashboard. Single-series only (
 
 
 
-### components/shared/court-art.tsx
+### `components/shared/court-art.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/court-art.tsx)
 
@@ -2278,7 +2278,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/court-card.tsx
+### `components/shared/court-card.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/court-card.tsx)
 
@@ -2308,7 +2308,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/empty-state.tsx
+### `components/shared/empty-state.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/empty-state.tsx)
 
@@ -2320,7 +2320,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/error-state.tsx
+### `components/shared/error-state.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/error-state.tsx)
 
@@ -2332,7 +2332,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/feature-item.tsx
+### `components/shared/feature-item.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/feature-item.tsx)
 
@@ -2344,7 +2344,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/filter-chip.tsx
+### `components/shared/filter-chip.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/filter-chip.tsx)
 
@@ -2356,7 +2356,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/footer.tsx
+### `components/shared/footer.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/footer.tsx)
 
@@ -2368,13 +2368,13 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/index.ts
+### `components/shared/index.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/index.ts)
 
 
 
-### components/shared/language-switcher.tsx
+### `components/shared/language-switcher.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/language-switcher.tsx)
 
@@ -2386,7 +2386,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/logo.tsx
+### `components/shared/logo.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/logo.tsx)
 
@@ -2404,7 +2404,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/marketing.tsx
+### `components/shared/marketing.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/marketing.tsx)
 
@@ -2428,7 +2428,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/navbar.tsx
+### `components/shared/navbar.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/navbar.tsx)
 
@@ -2446,7 +2446,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/notifications-bell.tsx
+### `components/shared/notifications-bell.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/notifications-bell.tsx)
 
@@ -2470,7 +2470,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/occupancy-timeline.tsx
+### `components/shared/occupancy-timeline.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/occupancy-timeline.tsx)
 
@@ -2482,7 +2482,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/page-header.tsx
+### `components/shared/page-header.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/page-header.tsx)
 
@@ -2500,7 +2500,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/password-input.tsx
+### `components/shared/password-input.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/password-input.tsx)
 
@@ -2512,7 +2512,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/pay-dialog.tsx
+### `components/shared/pay-dialog.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/pay-dialog.tsx)
 
@@ -2524,7 +2524,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/player-search.tsx
+### `components/shared/player-search.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/player-search.tsx)
 
@@ -2536,7 +2536,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/protected-route.tsx
+### `components/shared/protected-route.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/protected-route.tsx)
 
@@ -2554,7 +2554,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/reservation-card.tsx
+### `components/shared/reservation-card.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/reservation-card.tsx)
 
@@ -2604,7 +2604,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/reservation-detail-dialog.tsx
+### `components/shared/reservation-detail-dialog.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/reservation-detail-dialog.tsx)
 
@@ -2630,7 +2630,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/search-input.tsx
+### `components/shared/search-input.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/search-input.tsx)
 
@@ -2642,7 +2642,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/section-header.tsx
+### `components/shared/section-header.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/section-header.tsx)
 
@@ -2654,7 +2654,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/slot-picker.tsx
+### `components/shared/slot-picker.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/slot-picker.tsx)
 
@@ -2672,7 +2672,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/sport-icon.tsx
+### `components/shared/sport-icon.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/sport-icon.tsx)
 
@@ -2696,7 +2696,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/sport-picker.tsx
+### `components/shared/sport-picker.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/sport-picker.tsx)
 
@@ -2708,7 +2708,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/star-rating.tsx
+### `components/shared/star-rating.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/star-rating.tsx)
 
@@ -2726,7 +2726,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/stat-tile.tsx
+### `components/shared/stat-tile.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/stat-tile.tsx)
 
@@ -2738,7 +2738,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/status-badge.tsx
+### `components/shared/status-badge.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/status-badge.tsx)
 
@@ -2756,7 +2756,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/subsection-heading.tsx
+### `components/shared/subsection-heading.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/subsection-heading.tsx)
 
@@ -2768,7 +2768,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/theme-toggle.tsx
+### `components/shared/theme-toggle.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/theme-toggle.tsx)
 
@@ -2780,7 +2780,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/time-of-day-select.tsx
+### `components/shared/time-of-day-select.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/time-of-day-select.tsx)
 
@@ -2792,7 +2792,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/user-avatar.tsx
+### `components/shared/user-avatar.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/user-avatar.tsx)
 
@@ -2804,7 +2804,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/user-menu.tsx
+### `components/shared/user-menu.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/user-menu.tsx)
 
@@ -2816,7 +2816,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/shared/week-calendar.tsx
+### `components/shared/week-calendar.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/shared/week-calendar.tsx)
 
@@ -2861,7 +2861,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 ## UI primitiva (components/ui/)
 
 
-### components/ui/avatar.tsx
+### `components/ui/avatar.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/avatar.tsx)
 
@@ -2897,7 +2897,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/badge.tsx
+### `components/ui/badge.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/badge.tsx)
 
@@ -2915,7 +2915,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/button.tsx
+### `components/ui/button.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/button.tsx)
 
@@ -2933,7 +2933,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/card.tsx
+### `components/ui/card.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/card.tsx)
 
@@ -2981,7 +2981,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/dialog.tsx
+### `components/ui/dialog.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/dialog.tsx)
 
@@ -3059,7 +3059,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/dropdown-menu.tsx
+### `components/ui/dropdown-menu.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/dropdown-menu.tsx)
 
@@ -3155,7 +3155,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/field-styles.ts
+### `components/ui/field-styles.ts`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/field-styles.ts)
 
@@ -3167,7 +3167,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/input.tsx
+### `components/ui/input.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/input.tsx)
 
@@ -3179,7 +3179,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/kbd.tsx
+### `components/ui/kbd.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/kbd.tsx)
 
@@ -3191,7 +3191,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/label.tsx
+### `components/ui/label.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/label.tsx)
 
@@ -3203,7 +3203,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/popover.tsx
+### `components/ui/popover.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/popover.tsx)
 
@@ -3227,7 +3227,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/progress.tsx
+### `components/ui/progress.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/progress.tsx)
 
@@ -3239,7 +3239,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/select.tsx
+### `components/ui/select.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/select.tsx)
 
@@ -3305,7 +3305,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/separator.tsx
+### `components/ui/separator.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/separator.tsx)
 
@@ -3317,7 +3317,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/skeleton.tsx
+### `components/ui/skeleton.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/skeleton.tsx)
 
@@ -3329,7 +3329,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/sonner.tsx
+### `components/ui/sonner.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/sonner.tsx)
 
@@ -3341,7 +3341,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/switch.tsx
+### `components/ui/switch.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/switch.tsx)
 
@@ -3353,7 +3353,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/tabs.tsx
+### `components/ui/tabs.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/tabs.tsx)
 
@@ -3383,7 +3383,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/textarea.tsx
+### `components/ui/textarea.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/textarea.tsx)
 
@@ -3395,7 +3395,7 @@ A court's cover: its real photo when it has one, otherwise a painted top-down pl
 
 
 
-### components/ui/tooltip.tsx
+### `components/ui/tooltip.tsx`
 
 [Zdrojový soubor](https://github.com/tylmarek1/C01/blob/main/frontend/src/components/ui/tooltip.tsx)
 
