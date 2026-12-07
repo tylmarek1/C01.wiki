@@ -90,7 +90,7 @@ každého cvičení (DONE / PENDING / NOT RUN) vede jen [`project-state.md`](htt
 - **Release:** [Follow-up 2026-11-30 — `v4.2.0`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-11-30--review-merge-and-release-v420-c09-step-7),
   dále [`v4.2.1`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v421-2026-12-05), [`v4.2.2`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v422-2026-12-05), [`v4.2.3`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v423-2026-12-05), [`v4.2.4`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#release-v424-2026-12-07) (opravy z auditu kódu); [`CHANGELOG.md`](https://github.com/tylmarek1/C01/blob/main/CHANGELOG.md).
 - **CI:** [`.github/workflows/ci.yml`](https://github.com/tylmarek1/C01/blob/main/.github/workflows/ci.yml), výpisy [`docs/logs/ci-runs-summary.md`](https://github.com/tylmarek1/C01/blob/main/docs/logs/ci-runs-summary.md).
-- **Otevřené:** clean checkout jiným členem než autorem změny.
+- **Clean checkout jiným členem než autorem:** Josef Glogar, macOS, 558 passed ([Follow-up 2026-12-07 (3)](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-12-07-3--clean-checkout-by-a-member-other-than-the-author-c09-step-5-r-01-i-3)).
 
 ## C10 — Provoz
 
@@ -110,7 +110,8 @@ B (rozhovor), C (scénářové akceptační posouzení), D (krátký pilot). PR 
 - **Výběr metody a úpravy protokolu zapsané před provedením:** [`validation-plan.md` § C12](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#c12--výběr-metody-a-úpravy-protokolu-zapsáno-před-provedením-2026-11-30).
 - **Postup sezení pro tým a nástroj na data a readback:** [`docs/c12/`](https://github.com/tylmarek1/C01/tree/main/docs/c12).
 - **Pilot s AI agentem (není to validace):** tamtéž a [`docs/logs/c12-pilot-readback-2026-12-05.txt`](https://github.com/tylmarek1/C01/blob/main/docs/logs/c12-pilot-readback-2026-12-05.txt).
-- **Záznam sezení:** tabulka „Záznam“ v § C12, jakmile sezení proběhne.
+- **Provedené sezení 2026-12-06** (průzkumné, tři účastníci mimo tým, odchylka od protokolu, bez readbacku): [`validation-plan.md`](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#provedené-sezení-2026-12-06--průzkumné-odchylka-od-protokolu-zapsáno-2026-12-07).
+- **Plánované sezení metodou A:** tabulka „Záznam“ v § C12, jakmile proběhne.
 
 ## Závěrečné odevzdání
 

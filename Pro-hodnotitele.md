@@ -105,6 +105,7 @@ proto vycházejí jen z repozitáře, mají jeden registr a u každého tvrzení
 | C10: čtyři provozní situace s očekáváním zapsaným předem, logy, nalezená a opravená chyba | [`operations-trials.md`](https://github.com/tylmarek1/C01/blob/main/docs/operations-trials.md), [C10 záznam](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#c10--operational-situations-and-logs-executed) |
 | C11: plány A–D | [`validation-plan.md`](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md) |
 | C12: výběr metody a protokol zapsané předem, sada pro data a readback, pilot | [`validation-plan.md` § C12](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#c12--výběr-metody-a-úpravy-protokolu-zapsáno-před-provedením-2026-11-30), [`docs/c12/`](https://github.com/tylmarek1/C01/tree/main/docs/c12) |
+| C12: provedené průzkumné sezení 2026-12-06 se zjištěními, rozhodnutím a omezeními | [`validation-plan.md` § Provedené sezení](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#provedené-sezení-2026-12-06--průzkumné-odchylka-od-protokolu-zapsáno-2026-12-07) |
 | Registr rizik se skutečným zbytkovým rizikem (NOT VERIFIED tam, kde ošetření nebylo ověřeno) | [Risk register at `v4.2.3`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#risk-register-at-v423-2026-12-05--the-one-current-register) |
 
 **Mezera:** stav C12 je v [`project-state.md`](https://github.com/tylmarek1/C01/blob/main/docs/project-state.md#current-phase) a v
