@@ -81,7 +81,7 @@ každého cvičení (DONE / PENDING / NOT RUN) vede jen [`project-state.md`](htt
 - **Testy na baseline před změnou:** [C08 evidence](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#c08--controlled-change-evidence), [`test_c08_cancel_baseline.py`](https://github.com/tylmarek1/C01/blob/main/backend/tests/test_c08_cancel_baseline.py).
 - **Dodatek CR-01a:** matice dopadů přehlédla přesun rezervace, opraveno ve `v4.2.3`
   ([dodatek](https://github.com/tylmarek1/C01/blob/main/docs/intent-and-change.md#amendment-2026-12-05-cr-01a--the-impact-matrix-missed-reschedule)).
-- **Otevřené:** peer review karty v PR #100.
+- **Peer review:** Adam Mikoláš v PR #100 (2026-12-07, po implementaci), zpochybňuje A-07; [záznam](https://github.com/tylmarek1/C01/blob/main/docs/intent-and-change.md#peer-review-2026-12-07-cr-01-challenged-by-adam-mikoláš--after-implementation).
 
 ## C09 — Konfigurační management a release
 
@@ -111,7 +111,7 @@ B (rozhovor), C (scénářové akceptační posouzení), D (krátký pilot). PR 
 - **Postup sezení pro tým a nástroj na data a readback:** [`docs/c12/`](https://github.com/tylmarek1/C01/tree/main/docs/c12).
 - **Pilot s AI agentem (není to validace):** tamtéž a [`docs/logs/c12-pilot-readback-2026-12-05.txt`](https://github.com/tylmarek1/C01/blob/main/docs/logs/c12-pilot-readback-2026-12-05.txt).
 - **Provedené sezení 2026-12-06** (průzkumné, tři účastníci mimo tým, odchylka od protokolu, bez readbacku): [`validation-plan.md`](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#provedené-sezení-2026-12-06--průzkumné-odchylka-od-protokolu-zapsáno-2026-12-07).
-- **Plánované sezení metodou A:** tabulka „Záznam“ v § C12, jakmile proběhne.
+- **Sezení metodou A 2026-12-07** (jeden účastník mimo tým, A1 a A2 úspěšné bez pomoci, potvrzené readbackem): tabulka „Záznam“ v [`validation-plan.md` § C12](https://github.com/tylmarek1/C01/blob/main/docs/validation-plan.md#c12--výběr-metody-a-úpravy-protokolu-zapsáno-před-provedením-2026-11-30); surový zápis, výchozí stav a readback v [`docs/logs/`](https://github.com/tylmarek1/C01/tree/main/docs/logs) (`c12-*-2026-12-07.*`). Další dva účastníci téhož večera (P4, P5) hned pod tabulkou, readback [`c12-readback-2026-12-07-p4-p5.txt`](https://github.com/tylmarek1/C01/blob/main/docs/logs/c12-readback-2026-12-07-p4-p5.txt).
 
 ## Závěrečné odevzdání
 
