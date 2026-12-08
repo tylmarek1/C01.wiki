@@ -51,7 +51,8 @@ Pohledy: [use case §5.1](https://github.com/tylmarek1/C01/blob/main/docs/specif
   [G3 kdo vlastní který přechod](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#g3-transition-ownership-v02-statechart-52),
   [G4 runtime](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#g4-runtime--deployment-mapping).
 - **Návrhová sekvence a třídy:** [H1](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#h1-design-sequence-confirm-reservation-to-be),
-  [H2](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#h2-focused-design-class-diagram).
+  [H2](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#h2-focused-design-class-diagram) (H2 je historický pohled C03 s `_check_guards`;
+  aktuální: C05 § [Focused structural view](https://github.com/tylmarek1/C01/blob/main/docs/architecture-and-decisions.md#focused-structural-view) + dodatky).
 
 ## 5. Detailní návrh (C05)
 
