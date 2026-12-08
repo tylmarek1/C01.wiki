@@ -61,7 +61,7 @@ Shrnutí na jedné stránce: [Architektura](Architektura).
 | Co ukazujeme | Kde |
 |---|---|
 | CP1 A — Technical Design Review, pět kroků, linie Confirm + BR-02, na `v4.2.3` | [`cp1-final-2026-12/A-technical-design-review.md`](https://github.com/tylmarek1/C01/blob/main/docs/cp1-final-2026-12/A-technical-design-review.md) |
-| CP1 B — registr rizik: k datu A a C [na `v4.2.3`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#risk-register-at-v423-2026-12-05--the-one-current-register); aktuální [na `v4.2.4`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#risk-register-at-v424-2026-12-07--the-one-current-register) + [změny 2026-12-08](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-12-08--independent-review-of-the-submission-team-walk-through-on-v425-register-changes) (R-01…R-10, I-1…I-9) |
+| CP1 B — registr rizik: k datu A a C [na `v4.2.3`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#risk-register-at-v423-2026-12-05--the-one-current-register); aktuální [na `v4.2.4`](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#risk-register-at-v424-2026-12-07--the-one-current-register) + [změny 2026-12-08](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-12-08--independent-review-of-the-submission-team-walk-through-on-v425-register-changes) (R-01…R-10, I-1…I-11) |
 | CP1 C — status report, šest slidů šablony kurzu, na `v4.2.3` | [`cp1-final-2026-12/C-status-report.pptx`](https://github.com/tylmarek1/C01/blob/main/docs/cp1-final-2026-12/C-status-report.pptx) |
 | Originály prezentované 2026-11-01 (beze změny, jak žádá §4 zadání) | [`cp1-presented-2026-11-01/`](https://github.com/tylmarek1/C01/tree/main/docs/cp1-presented-2026-11-01) |
 | Co v prezentaci 2026-11-01 nesedělo a jak jsme to opravili | [Follow-up 2026-11-29](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#follow-up-2026-11-29--what-the-cp1-defence-actually-showed-and-one-register) |
@@ -122,7 +122,7 @@ Pilot s AI agentem **není** validace a tak ho také nevydáváme.
 | Implementace, regrese, release `v4.2.0` | [C09](https://github.com/tylmarek1/C01/blob/main/docs/evidence-and-evolution.md#c09--cr-01-implemented-integration-ci-and-release-candidate), [`test_cancel_cutoff_api.py`](https://github.com/tylmarek1/C01/blob/main/backend/tests/test_cancel_cutoff_api.py) |
 | Co matice dopadů přehlédla (přesun rezervace obcházel lhůtu) a oprava ve `v4.2.3` | [Dodatek CR-01a](https://github.com/tylmarek1/C01/blob/main/docs/intent-and-change.md#amendment-2026-12-05-cr-01a--the-impact-matrix-missed-reschedule), [`test_reschedule_cutoff.py`](https://github.com/tylmarek1/C01/blob/main/backend/tests/test_reschedule_cutoff.py) |
 
-**Mezera:** peer review Change Card ([PR #100](https://github.com/tylmarek1/C01/pull/100#pullrequestreview-6227259529), Adam Mikoláš) proběhlo až po implementaci a A-07 (2 h) zůstává zpochybněné.
+**Mezera:** peer review Change Card ([PR #100](https://github.com/tylmarek1/C01/pull/100#pullrequestreview-6227259529), Adam Mikoláš) proběhlo až po implementaci; tým námitky k A-07 zodpověděl 2026-12-08 ([komentář](https://github.com/tylmarek1/C01/pull/100#issuecomment-7500501816), 2 h ponecháno s triggerem).
 
 ### Reprodukovatelný build a release (3 b.)
 
